@@ -1,7 +1,7 @@
 _For next week:_
 
 1. Read the introduction and first chapter of Michael Bhaskar’s [The Content Machine: The Problem of Publishing](https://anthempress.com/the-content-machine-mbp). You can download the [introduction PDF here](https://www.dropbox.com/s/478iukqana37bv3/Bhaskar-content-machine-intro.pdf?dl=0)and the [chapter 1 PDF here](https://www.dropbox.com/s/awbm6za8ltm3ibb/Bhaskar-chapter-1.pdf?dl=0)).
-2. Read the introduction and Chapter 1 of [Post-Digital Print](http://postdigitalprint.org/)](http://postdigitalprint.org/) (PDF link in right column).
+2. Read the introduction and Chapter 1 of [Post-Digital Print](http://postdigitalprint.org/) (PDF link in right column).
 3. Create a [Substack](https://substack.com/) blog. You may make it subscription only if you like. You can create a Wordpress blog if you already have experience with Wordpress.
 4. Quote one of the texts and post a response to the quote on your blog.
 5. Install Adobe CS on your laptop. Instructions below.
