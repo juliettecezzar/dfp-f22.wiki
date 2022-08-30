@@ -4,9 +4,7 @@ For next week:
 2. Read the introduction and Chapter 1 of [Post-Digital Print](http://postdigitalprint.org/)](http://postdigitalprint.org/) (PDF link in right column).
 3. Create a [Substack](https://substack.com/) blog. You may make it subscription only if you like. You can create a Wordpress blog if you already have experience with Wordpress.
 4. Quote one of the texts and post a response to the quote on your blog.
-5. Install Adobe CS on your laptop.
-
-Install Adobe CS on your laptop. Instructions below.
+5. Install Adobe CS on your laptop. Instructions below.
 
 Other books to get, if you want to have a physical copy:
 
