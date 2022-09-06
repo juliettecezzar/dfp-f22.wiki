@@ -6,15 +6,15 @@ Think about what makes them different from each other. What’s the difference b
 
 Start a new document in InDesign that is 16 pages long, with facing pages. On the first page, say what is the same about them all. Then, lay out the images that show what the differences are, and your analysis of those images. Images should be on the left hand page, analysis on the right hand page. Lay out your pages as follows:
 
-first page: overall description about the genre and why you chose it
+* first page: overall description about the genre and why you chose it
+* pages 2–3: differences in the 2 covers
+* pages 4–7: differences in photography choices, rules, style
+* pages 8-9: differences in Headline text
+* pages 10-11: differences in Body/paragraph text
+* pages 12-13: differences in other text elements
+* pages 14-15: differences in use of color
+* page 16: blank, your name and date
 
-pages 2–3: differences in the 2 covers
-pages 4–7: differences in photography choices, rules, style
-pages 8-9: differences in Headline text
-pages 10-11: differences in Body/paragraph text
-pages 12-13: differences in other text elements
-pages 14-15: differences in use of color
-page 16: blank, your name and date
 Get used to the tools. Find out how to do what you don’t know. How can you work faster with key commands? Will renaming your files help you find them faster? I would suggest watching these [tutorials](https://www.lynda.com/InDesign-tutorials/InDesign-CC-2017-Essential-Training/466174-2.html) from [lynda.com](http://answers.library.newschool.edu/faq/68286) to get your bearings in the software.
 
 [Export your InDesign file as a PDF](https://www.google.com/search?q=how+do+I+export+an+indesign+document+as+a+pdf&rlz=1C5CHFA_enUS808US808&oq=how+do+I+export+an+indesign+document+as+a+pdf&aqs=chrome..69i57j0l2.9984j0j0&sourceid=chrome&ie=UTF-8) and post it to your class blog.
