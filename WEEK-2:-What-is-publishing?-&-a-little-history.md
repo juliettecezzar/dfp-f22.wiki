@@ -23,9 +23,9 @@ Read [What is Graphic and Communication Design?](https://www.dropbox.com/s/ahm1v
 
 Watch [this lecture from me about form and content](https://vimeo.com/manage/videos/452421697)
 
-Class notes
-In-class InDesign demo
+## Class notes
+### In-class InDesign demo
 [Recording of a demo I've done in the past](https://drive.google.com/file/d/1orMPh-UsliIIUBH_BL-DH6T2zcxKENtt/view?usp=sharing)
-On the reading
+### On the reading
 There are many different definitions of publishing and design. Oftentimes even the effort to define them will make it even less clear what these activities are. Yet in the end, this is the work of this class, so it's good to have some common understanding.
 Bhaskar's thesis is that publishing isn't just making something public. He hinges publishing on filtering and amplification. This definition can be useful for us in asking questions like: how should we filter? What do we filter? How should we amplify? What do we amplify?
