@@ -59,3 +59,5 @@ Some books that can be useful:
 [Book Design Made Simple](https://www.amazon.com/s?k=book+design+made+simple&i=stripbooks&crid=2MA8391MCGG5J&sprefix=book+Design+m%2Cstripbooks%2C128&ref=nb_sb_ss_i_1_13)
 
 Class notes
+
+Defining publishing: 
