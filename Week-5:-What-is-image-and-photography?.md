@@ -1,7 +1,7 @@
 ## In class: 
-## Review of pages. Looking at type rules.
-## Talking about images. What is an image? 
-## Demo of Blurb Book Creator.
+* Review of pages. Looking at type rules.
+* Talking about images. What is an image? 
+* Demo of Blurb Book Creator.
 
 
 
