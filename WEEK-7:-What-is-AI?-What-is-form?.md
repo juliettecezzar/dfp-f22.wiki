@@ -10,7 +10,7 @@
 
 _For next week:_
 
-* Write out six ideas for your project in your blog, based on [what we discussed in class](https://www.dropbox.com/s/4wi6dnn22wzriil/ideas.mp4?dl=0). Look over [the notes here](https://docs.google.com/presentation/d/1WWWrTvaE_HX-HG_6hF-G102LXrkXsUB9IxaAwK3SAQI/edit#slide=id.ga1b3a95c31_0_47) for inspiration. The format should hit all four areas, written out as in the following example:
+* Write out six ideas for your project in your blog, based on what we discussed in class for inspiration. The format should hit all four areas, written out as in the following example:
 
 > * Content: Photos of dogs, scratch-and-taste stickers
 > * Medium/format: 12in x 12in book
