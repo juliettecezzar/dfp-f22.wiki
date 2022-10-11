@@ -7,6 +7,9 @@
 1:30–2:40
 * What is an idea? 
 
+15 min: Duplicate [this sheet](https://docs.google.com/spreadsheets/d/1MktyDlW2rzbFEJgyn8KydeDCPTahpnjB2ajSyxnuxxo/edit#gid=0) and fill out 8 possibilities for each column.
+15 min:
+15 min: 
 
 _For next week:_
 
