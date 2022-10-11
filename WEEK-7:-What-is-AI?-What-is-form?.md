@@ -10,7 +10,7 @@
 
 _For next week:_
 
-* Write out six ideas for your project in your blog, based on what we discussed in class for inspiration. The format should hit all four areas, written out as in the following example:
+* Write out six ideas for your project in your blog, based on what we discussed in class for inspiration. You should be using already existing content, unless you can create the content by next week. The format should hit all four areas, written out as in the following example:
 
 > * Content: Photos of dogs, scratch-and-taste stickers
 > * Medium/format: 12in x 12in book
