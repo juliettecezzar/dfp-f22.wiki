@@ -8,8 +8,7 @@
 ### What is an idea? 
 
 * 15 min: Duplicate [this sheet](https://docs.google.com/spreadsheets/d/1MktyDlW2rzbFEJgyn8KydeDCPTahpnjB2ajSyxnuxxo/edit#gid=0) and fill out 8 possibilities for each column.
-* 15 min:
-* 15 min: 
+* 15 min: Combine the items cross-wise to come up with a possible vision.
 
 _For next week:_
 
@@ -29,9 +28,12 @@ Take photos of: 3 books that are interesting because of their typography; 3 book
 
 * Typography-Cezzar-01.jpg
 * Typography-Cezzar-02.jpg
+* Typography-Cezzar-03.jpg
 * Form-Cezzar-01.jpg
 * Form-Cezzar-02.jpg
+* Form-Cezzar-03.jpg
 * Images-Cezzar-01.jpg
 * Images-Cezzar-02.jpg
+* Images-Cezzar-03.jpg
 
 
