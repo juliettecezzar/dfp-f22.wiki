@@ -1,15 +1,3 @@
-12:20–1:15
-* Discussing the readings, discussing Figma and its limitations and nudges. 
-
-1:15–1:30
-* Break
-
-1:30–2:40
-### What is an idea? 
-
-* 15 min: Duplicate [this sheet](https://docs.google.com/spreadsheets/d/1MktyDlW2rzbFEJgyn8KydeDCPTahpnjB2ajSyxnuxxo/edit#gid=0) and fill out 8 possibilities for each column.
-* 15 min: Combine the items cross-wise to come up with a possible vision.
-
 _For next week:_
 
 * Write out six ideas for your project in your blog, based on what we discussed in class for inspiration. You should be using already existing content, unless you can create the content by next week. The format should hit all four areas, written out as in the following example:
@@ -36,4 +24,17 @@ Take photos of: 3 books that are interesting because of their typography; 3 book
 * Images-Cezzar-02.jpg
 * Images-Cezzar-03.jpg
 
+_in class_
+
+12:20–1:15
+* Discussing the readings, discussing Figma and its limitations and nudges. 
+
+1:15–1:30
+* Break
+
+1:30–2:40
+### What is an idea? 
+
+* 15 min: Duplicate [this sheet](https://docs.google.com/spreadsheets/d/1MktyDlW2rzbFEJgyn8KydeDCPTahpnjB2ajSyxnuxxo/edit#gid=0) and fill out 8 possibilities for each column.
+* 15 min: Combine the items cross-wise to come up with a possible vision.
 
