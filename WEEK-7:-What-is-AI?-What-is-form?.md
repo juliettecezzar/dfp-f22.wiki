@@ -21,6 +21,14 @@ _For next week:_
 * Read [The Next Word](https://www.newyorker.com/magazine/2019/10/14/can-a-machine-learn-to-write-for-the-new-yorker?) by John Seabrook.
 * Read [[If You’re Worried About DALL·E Replacing Illustrators, You Don’t Understand The Power of Illustration](https://eyeondesign.aiga.org/if-youre-worried-about-dall%c2%b7e-replacing-illustrators-you-dont-understand-the-power-of-illustration/) by Julien Posture.
 
-### Lay out your essays into a book using InDesign. 
+### Visit the NYABF (October 13–15). 
+Take photos of: 3 books that are interesting because of their typography; 3 books that are interesting because of their form; 3 books that are interesting because of their images. Name them using the following examples, and [put them in this folder](https://drive.google.com/drive/folders/1Al5_tfbaeONIIUrpY435fQKJhsFZRBpz?usp=sharing). **Please don't put them into a subfolder**, so that we can look at them all together: 
 
-Again, your best bet is to start your new document with "master text frame" checked, so that you can just import your text, also make sure that you are setting generous margins. It can be any size (not limited to Blurb sizes this time!) but keep in mind that you will be printing it yourself, so your limitation will be that a spread fits on a letter-size piece of paper, and is cut down from that printout. Create a table of contents and an "editor's note" that briefly introduces the content. Post a spread of your book to your blog (preferably a chapter/essay opener) and write a paragraph about how your decisions about format, type, spacing, and color relate to the content. Print that spread at full scale and bring it to class. Your decisions should have some relationship to the content.
+* Typography-Cezzar-01.jpg
+* Typography-Cezzar-02.jpg
+* Form-Cezzar-01.jpg
+* Form-Cezzar-02.jpg
+* Images-Cezzar-01.jpg
+* Images-Cezzar-02.jpg
+
+
