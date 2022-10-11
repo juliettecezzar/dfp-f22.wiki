@@ -27,7 +27,7 @@ Take photos of: 3 books that are interesting because of their typography; 3 book
 _in class_
 
 12:20–1:15
-* Discussing the readings, discussing Figma and its limitations and nudges. 
+* Discussing Figma and its limitations and nudges, looking at the image stories. 
 
 1:15–1:30
 * Break
