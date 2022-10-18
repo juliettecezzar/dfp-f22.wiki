@@ -5,6 +5,6 @@
 
 * Go back through the pages above to figure out if you have posted all of the assignments to your blog. Post anything that is missing so far. Ping me on Slack if you're not sure about something.
 
-Read this, from me, about critique:
+* Read this, from me, about critique:
 https://deardesignstudent.com/why-is-so-much-of-design-school-a-waste-of-time-39ec2a1aa7d5
 
