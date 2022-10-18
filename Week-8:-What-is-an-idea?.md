@@ -4,3 +4,7 @@
 * Outside of class, you are judged harshly if you don't conform to what is widely acceptable/nice. Watch your urge to make nice things that will make people say "that is nice." No one in this class is going to be like "oh no no that is not nice" if you make something that's too big or too small or breaks our expectations about what it should be. We are all bored. Life is short. Don't be afraid to make something interesting that you haven't seen before.
 
 * Go back through the pages above to figure out if you have posted all of the assignments to your blog. Post anything that is missing so far. Ping me on Slack if you're not sure about something.
+
+Read this, from me, about critique:
+https://deardesignstudent.com/why-is-so-much-of-design-school-a-waste-of-time-39ec2a1aa7d5
+
